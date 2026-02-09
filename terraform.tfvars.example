@@ -1,0 +1,13 @@
+# Example Terraform Variables File
+# Copy this file to terraform.tfvars and update with your values
+
+resource_group_name = "rg-rag-app-dev"
+location            = "eastus"
+
+tags = {
+  Environment = "Development"
+  ManagedBy   = "Terraform"
+  Project     = "RAG-Application"
+  Owner       = "YourName"
+  CostCenter  = "Engineering"
+}
